@@ -2,27 +2,26 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *" # se ejecuta todos los días a la medianoche
+    - cron: "17 0 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
-      - name: Generate the snake
-        uses: Platane/snk@v3
+      - uses: Platane/snk@v3
         with:
           github_user_name: BallesterosDev56
           outputs: |
-            ./output/github-contribution-grid-snake.svg
-          color_snake: '#00FF00'           
-          color_dots: '#444,#c6e48b,#7bc96f,#239a3b,#196127' 
+            output/snake.svg?color_snake=#0f172a&color_dots=#ebedf0,#c7d2fe,#818cf8,#4f46e5,#312e81
+            output/snake-dark.svg?color_snake=#f8fafc&color_dots=#161b22,#312e81,#4f46e5,#818cf8,#c7d2fe
 
-      - name: Commit and Push
-        uses: EndBug/add-and-commit@v9
+      - uses: EndBug/add-and-commit@v9
         with:
           author_name: github-actions
           author_email: github-actions@github.com
