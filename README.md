@@ -18,6 +18,7 @@ Python · TypeScript · FastAPI · NestJS · LangGraph · PostgreSQL · Redis ·
 
 [Website](https://www.ballesterosdeveloper.site) · [LinkedIn](https://www.linkedin.com/in/daniel-ballesteros-44b70817b/) · [Email](mailto:ballesterosdeveloper56@gmail.com)
 
-
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/BallesterosDev56/BallesterosDev56/main/output/github-contribution-grid-snake.svg">
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BallesterosDev56/BallesterosDev56/main/output/snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/BallesterosDev56/BallesterosDev56/main/output/snake.svg">
+</picture>
